@@ -1,6 +1,6 @@
 # Ogólne wytyczne
 Tłumaczenie powinno trymać klimat dark fantasy, trzymając się wysokiego rejestru i starodawnego języka.
-Przy dobieraniu odpowiedniego słownictwa należy unikać określeń potocznych lub anachronicznych dla fantastycznego okresu późnego średniowiecza / odrodzenia, które burzyłyby immersję (np. niesławne "_Moebius odgrywał rolę zgrzybiałego wróżbity_" lub "_Znajdziesz mnie za każdym fatalnym zakrętem, który weźmiesz_" z tłumaczeń LoKarchives).
+Przy dobieraniu odpowiedniego słownictwa należy unikać określeń potocznych, anachronicznych dla fantastycznego okresu późnego średniowiecza / odrodzenia lub dosłownie tłumaczonych kalek z języka angielskiego, które burzyłyby immersję (np. niesławne "_Moebius odgrywał rolę zgrzybiałego wróżbity_" lub "_Znajdziesz mnie za każdym fatalnym zakrętem, który weźmiesz_" z tłumaczeń LoKarchives).
 
 Nazwy własne powinny być tłumaczone tak długo, jak jest to językowo możliwe.
 
