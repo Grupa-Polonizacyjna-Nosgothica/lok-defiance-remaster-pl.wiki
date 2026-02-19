@@ -1,1 +1,0 @@
-To jest główna strona projektu spolszczenia LoK: Defiance Remastered
