@@ -63,9 +63,9 @@ Dla innych, mniej ważnych przedmiotów pojawiających się w ekwipunku gracza p
 | Hylden Champion        | Czempion Hyldenów        |
 
 # Pozostałe
-|      🇺🇸 Angielski      |  🇵🇱 Polskie tłumaczenie  |
+|      🇺🇸 Angielski      |  🇵🇱 Polskie tłumaczenie |
 | ---------------------- | ----------------------- |
 | Wheel of Fate          | Koło Przeznaczenia      |
 | Corruption (of the Pillars) | Skażenie (Filarów) |
-| Material Realm | Świat Fizyczny / Sfera Fizyczna |
-| Spectral Realm | Świat Duchowy / Sfera Duchowa   |
+| Material Realm         | Sfera Fizyczna          |
+| Spectral Realm         | Sfera Duchowa           |
